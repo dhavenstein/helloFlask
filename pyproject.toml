@@ -9,3 +9,8 @@ dependencies = [
     "flask>=3.1.0",
     "wikipedia>=1.4.0",
 ]
+
+[dependency-groups]
+dev = [
+    "ty==1.0.0",
+]
